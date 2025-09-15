@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1757914073999,
+    "lorry_no": "HZ 4176",
+    "material": "MIX",
+    "quantity": 0.87,
+    "price": 6520,
+    "date": "9/15/2025"
+  },
+  {
+    "id": 1757914475942,
+    "lorry_no": "LM 4865",
+    "material": "3/4",
+    "quantity": 5,
+    "price": 0,
+    "date": "9/15/2025"
+  },
+  {
+    "id": 1757914503339,
+    "lorry_no": "HZ 4176",
+    "material": "MIX",
+    "quantity": 0.87,
+    "price": 6520,
+    "date": "9/15/2025"
+  },
+  {
+    "id": 1757914550762,
+    "lorry_no": "LM 4815",
+    "material": "ABC",
+    "quantity": 5.5,
+    "price": 0,
+    "date": "9/15/2025"
+  },
+  {
+    "id": 1757914596061,
+    "lorry_no": "48-3177",
+    "material": "3/4",
+    "quantity": 0.92,
+    "price": 5800,
+    "date": "9/15/2025"
+  }
+]

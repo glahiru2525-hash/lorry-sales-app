@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lorry Sales App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sales Management System</h1>
+  </header>
+
+  <main>
+    <!-- Dashboard -->
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <div id="dashboardCards" class="card-container"></div>
+      <div class="totals">
+        <p><strong>Total Quantity:</strong> <span id="totalQty">0</span></p>
+        <p><strong>Total Sales:</strong> Rs. <span id="totalSales">0</span></p>
+      </div>
+    </section>
+
+    <!-- Add Sale -->
+    <section id="addSaleSection">
+      <h2>Add Sale Entry</h2>
+      <div class="form-grid">
+        <input type="text" id="lorry_no" placeholder="Lorry No">
+        <select id="material">
+          <option value="">Select Material</option>
+          <option>MIX</option>
+          <option>3/4</option>
+          <option>M.SAND</option>
+          <option>Quarry Dust</option>
+          <option>ABC</option>
+          <option>Chip</option>
+          <option>6x9</option>
+          <option>6x4</option>
+        </select>
+        <input type="number" id="quantity" placeholder="Quantity">
+        <input type="number" id="price" placeholder="Price">
+        <label><input type="checkbox" id="credit"> Credit</label>
+        <button id="addSaleBtn">➕ Add Sale</button>
+      </div>
+    </section>
+
+    <!-- Search -->
+    <section id="searchSection">
+      <h2>Search Lorry</h2>
+      <input type="text" id="searchBox" placeholder="Search by Lorry No">
+      <table id="searchResults">
+        <thead>
+          <tr>
+            <th>Lorry No</th><th>Material</th><th>Qty</th><th>Price</th><th>Date</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Today’s Sales -->
+    <section id="todaySection">
+      <h2>Today's Sales</h2>
+      <table id="todaySales">
+        <thead>
+          <tr>
+            <th>Lorry No</th><th>Material</th><th>Qty</th><th>Price</th><th>Date</th><th>❌</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
